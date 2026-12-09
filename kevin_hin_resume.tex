@@ -1,41 +1,12 @@
 \documentclass[letterpaper,12pt]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[letterpaper,left=0.5in,right=0.5in,top=0.5in,bottom=0.5in]{geometry}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
-\usepackage{tabularx}
 \input{glyphtounicode}
 
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\pagestyle{empty}
 
 \urlstyle{same}
 
@@ -46,12 +17,10 @@
 % Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+}{}{0em}{}[\titlerule \vspace{-5pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
-%-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
@@ -67,21 +36,12 @@
     \end{tabular*}\vspace{-7pt}
 }
 
-\newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
+      \small#1 & \small#2 \\
     \end{tabular*}\vspace{-7pt}
 }
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
@@ -89,33 +49,32 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-%------------------------------------------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \begin{document}
     %----------HEADING----------
     \begin{center}
-        \textbf{\Huge \scshape Kevin Hin} \\ \vspace{1pt}
+        {\Huge \scshape Kevin Hin} \\ \vspace{1pt}
         \small (313) 338-4319 $|$ \href{mailto:kevinhin0830@gmail.com}{\underline{kevinhin0830@gmail.com}} $|$ 
-        \href{https://www.linkedin.com/in/kevin-hhin/}{\underline{linkedin.com/in/kevin-hhin/}}
-        $|$ 
+        \href{https://www.linkedin.com/in/kevin-hhin/}{\underline{linkedin.com/in/kevin-hhin/}} $|$ 
         \href{https://github.com/Kevin4663}{\underline{github.com/Kevin4663}}
     \end{center}
+
     %-----------EDUCATION-----------
     \section{Education}
       \resumeSubHeadingListStart
         \resumeSubheading
-          {Wayne State University}{Graduation Fall 2026}
-          {B.S. Computer Science}
-          {Detroit, MI}
+          {Wayne State University}{Dec 2026}
+          {B.S. in Computer Science}{Detroit, MI}
       \resumeSubHeadingListEnd
       
-    %----------- TECHNICAL SKILLS-----------
+    %-----------TECHNICAL SKILLS-----------
     \section{Technical Skills}
      \begin{itemize}[leftmargin=0.15in, label={}]
         \small{\item{
-        {\textbf{Languages}: C\#, Python, TypeScript, Java, HTML, CSS, SQL, Bash, PowerShell, Terraform, Ansible}\\
-        {\textbf{Frameworks \& Libraries}: .NET, Node.js, React.js, Next.js, NestJS, Angular}\\
-        {\textbf{Technologies}: Azure, DBMS (MongoDB, PostgreSQL, Cosmos DB), Git, Linux, Docker, Proxmox, Tailscale}
+        {\textbf{Languages}: C\#, Python, TypeScript, JavaScript, Java, SQL, Bash, PowerShell, HTML/CSS}\\
+        {\textbf{Frameworks \& Libraries}: .NET, Node.js, React, Next.js, NestJS, Angular}\\
+        {\textbf{Technologies}: Azure, DBMS (MongoDB, PostgreSQL, Cosmos DB), Git, Linux, Docker}
+
     }}
     \end{itemize}
        
@@ -124,59 +83,47 @@
       \resumeSubHeadingListStart
     
         \resumeSubheading
-            {\textbf{IT Intern}}{May 2026 -- Aug 2026}
-            {Meijer, Pharmacy}{Grand Rapids, MI}
+            {IT Intern}{May 2026 -- Aug 2026}
+            {Meijer -- Pharmacy Systems}{Grand Rapids, MI}
             \resumeItemListStart
-                \resumeItem{\textbf{Modernized existing inbound pharmacy telephone communications} to automatically recognize previous users and serve patient data without human intervention.}
-                \resumeItem{\textbf{Decreased manual user input and pharmacist intervention}, mitigating customer input errors and shortening call durations to drive labor savings.}
-                \resumeItem{\textbf{Created a serverless, vendor-agnostic API} using Azure Function Apps to run services while maintaining compatibility with pharmacy software vendors.}
-                \resumeItem{\textbf{Designed HIPAA compliant data layer} using Cosmos DB to securely cache patient data, optimizing performance and enabling a personalized call experience.}
+                \resumeItem{Built and deployed a C\#/.NET API prototype that identifies callers by phone number and retrieves pharmacy data from an EHR to help automate routine pharmacy calls.}
+                \resumeItem{Stored phone numbers and external patient IDs in Azure Cosmos DB without exposing internal patient IDs.}
+                \resumeItem{Used Azure Functions and API Management to build a vendor agnostic interface for providing selected patient data to an IVR vendor.}
+                \resumeItem{Worked with multiple teams and pharmacy product owners and presented the prototype to executive leadership.}
             \resumeItemListEnd
       
         \resumeSubheading
-            {\textbf{Advanced Repair Agent}}{August 2024 -- May 2026}
-           {Best Buy, Geek Squad}{Westland, MI}
+            {Advanced Repair Agent}{Aug 2024 -- May 2026}
+            {Best Buy -- Geek Squad}{Westland, MI}
             \resumeItemListStart
-                \resumeItem{\textbf{Diagnosed complex hardware and software failures} across diverse consumer electronics.}
-                \resumeItem{\textbf{Analyzed user provided symptoms} through \textbf{monitoring tools} to isolate root causes.}
-                \resumeItem{\textbf{Translated technical diagnostics into insights} for non-technical clients.}
-                \resumeItem{\textbf{Delivered technical support} across \textbf{in-person, telephone, and digital interface}.}
+                \resumeItem{Diagnosed and resolved hardware, OS, and driver failures across Windows, macOS, and mobile devices, consistently closing 4 repair tickets per shift to meet daily turnaround targets.}
+                \resumeItem{Analyzed client reported symptoms using system monitoring and diagnostic utilities to isolate root causes and restore device stability.}
+                \resumeItem{Explained diagnostic findings and recommendations to non-technical clients while consistently meeting membership sales targets.}
+                \resumeItem{Provided technical support in person, by phone, and through remote digital channels.}
             \resumeItemListEnd
           
       \resumeSubHeadingListEnd
       
-       %-----------PROJECTS-----------
+    %-----------PROJECTS-----------
     \section{Projects}
-        \resumeSubHeadingListStart  
-
-       % AI Requirements Generator
-\resumeProjectHeading
-    {\textbf{AI Requirements Generator - Urban Science} \emph{(Angular, NestJS, PostgreSQL, OpenRouter/Ollama)}} {}
-    \resumeItemListStart
-        \resumeItem{\textbf{Developed a full-stack web app} that processes business documents and automatically \textbf{generates software requirement} tickets for Azure DevOps.}
-        \resumeItem{\textbf{Engineered backend services} with NestJS and PostgreSQL including authentication and record keeping/editing of generated documents.}
-        \resumeItem{\textbf{Integrated LLMs via OpenRouter} (optionally through Ollama) to process business documents into project specifications automatically.}
-    \resumeItemListEnd
-        
-        % Sea Spot
-        % \resumeProjectHeading
-        %     {\textbf{Sea Spot} \emph{(Next.js +  Spotify API + BetterAuth)}} {}
-        %     \resumeItemListStart
-        %         \resumeItem{\textbf{Engineered a full-stack Next.js web app} integrating with the \textbf{Spotify API} to display personalized music recommendations based on an MBTI-style personality quiz.}
-        %         \resumeItem{\textbf{Integrated the Spotify API} to fetch user listening data, top artist, and preferred genres.}
-        %         \resumeItem{\textbf{Database-less user authentication} with \textbf{OAuth 2.0} and \textbf{BetterAuth} to securely handle Spotify integration and manage sessions.}
-        %     \resumeItemListEnd
-        
-        %Home Lab Project
+      \resumeSubHeadingListStart  
 
         \resumeProjectHeading
-    {\textbf{Self-Hosted Homelab Server} \emph{(Proxmox VE, Terraform, Ansible, Tailscale, Linux)}} {}
-    \resumeItemListStart
-        \resumeItem{\textbf{Deployed a Proxmox Server} running Linux VMs and LXC containers to isolate development environments, game servers, and local AI.}
-        \resumeItem{\textbf{Automated deployment} with IAC via Terraform and Ansible using reusable VM/containers for consistent deployments.}
-        \resumeItem{\textbf{Securely enabled exposed server outside local network via Tailscale} to reach internal services and host multiplayer game sessions without exposing ports to the public internet.}
-        \resumeItem{\textbf{Deployed self-hosted development and AI workloads}, including remote coding environments, game servers, and local Ollama LLM endpoints.}
-    \resumeItemListEnd
-        \resumeSubHeadingListEnd
+            {\textbf{AI Requirements Generator -- Urban Science} $|$ \emph{Angular, NestJS, PostgreSQL, OpenRouter, Ollama}}{}
+            \resumeItemListStart
+                \resumeItem{Developed a full stack web app that automatically turns business documents into Azure DevOps requirement tickets for Urban Science's Wayne State senior capstone.}
+                \resumeItem{Built backend services with NestJS and PostgreSQL for authentication and management of generated documents.}
+                \resumeItem{Configured OpenRouter and Ollama to return structured responses that match Azure DevOps ticket fields.}
+            \resumeItemListEnd
+
+        \resumeProjectHeading
+            {\textbf{Self Hosted Homelab} $|$ \emph{Proxmox, Terraform, Ansible, Tailscale, Linux}}{}
+            \resumeItemListStart
+                \resumeItem{Deployed a Proxmox server running Linux VMs and LXC containers for remote development, multiplayer game servers, and local LLM inference.}
+                \resumeItem{Automated VM and container deployment using Infrastructure as Code (Terraform and Ansible) with Cloud-Init templates for reproducible deployments.}
+                \resumeItem{Configured networking with Tailscale to securely access internal services and host multiplayer sessions without exposing public ports.}
+            \resumeItemListEnd
+
+      \resumeSubHeadingListEnd
         
 \end{document}
