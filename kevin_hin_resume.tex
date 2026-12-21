@@ -4,7 +4,7 @@
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
-\input{glyphtounicode}
+\input{glyphtounicode} % chktex 27
 
 \pagestyle{empty}
 
@@ -52,76 +52,75 @@
     %----------HEADING----------
     \begin{center}
         {\Huge \scshape Kevin Hin} \\ \vspace{1pt}
-        \small (313) 338-4319 $|$ \href{mailto:kevinhin0830@gmail.com}{\underline{kevinhin0830@gmail.com}} $|$ 
-        \href{https://www.linkedin.com/in/kevin-hhin/}{\underline{linkedin.com/in/kevin-hhin/}} $|$ 
+        \small (313) 338--4319 $|$ \href{mailto:kevinhin0830@gmail.com}{\underline{kevinhin0830@gmail.com}} $|$
+        \href{https://www.linkedin.com/in/kevin-hhin/}{\underline{linkedin.com/in/kevin-hhin/}} $|$
         \href{https://github.com/Kevin4663}{\underline{github.com/Kevin4663}}
     \end{center}
 
     %-----------EDUCATION-----------
     \section{Education}
-      \resumeSubHeadingListStart
-        \resumeSubheading
-          {Wayne State University - College of Engineering}{Dec 2026}
+      \resumeSubHeadingListStart%
+        \resumeSubheading%
+          {Wayne State University --- College of Engineering}{Dec 2026}
           {Bachelors of Science in Computer Science}{Detroit, MI}
-      \resumeSubHeadingListEnd
-      
+      \resumeSubHeadingListEnd%
+
     %-----------TECHNICAL SKILLS-----------
     \section{Technical Skills}
      \begin{itemize}[leftmargin=0.15in, label={}]
         \small{\item{
         {\textbf{Languages}: C\#, Python, TypeScript/JavaScript, Java, C/C++, SQL, Bash, PowerShell, HTML/CSS}\\
-        {\textbf{Frameworks \& Libraries}: .NET, Node.js, React, Next.js, NestJS, Angular}\\
+        {\textbf{Frameworks \& Libraries}: \mbox{.NET}, Node.js, React, Next.js, NestJS, Angular}\\
         {\textbf{Technologies}: Azure, DBMS (MongoDB, PostgreSQL, Cosmos DB), Git, Linux, Docker}
 
     }}
     \end{itemize}
-       
+
     %-----------EXPERIENCE-----------
     \section{Experience}
-      \resumeSubHeadingListStart
-    
-        \resumeSubheading
-            {IT Intern}{May 2026 -- Aug 2026}
+    \resumeSubHeadingListStart%
+    \resumeSubheading%
+            {IT Intern}{May 2026 --- Aug 2026}
             {Meijer}{Grand Rapids, MI}
-            \resumeItemListStart
+            \resumeItemListStart%
                 \resumeItem{Built and deployed a C\#/.NET API prototype that identifies callers by phone number and retrieves pharmacy data from an EHR to help automate routine pharmacy calls.}
                 \resumeItem{Stored phone numbers and external patient IDs in Azure Cosmos DB without exposing internal patient IDs.}
                 \resumeItem{Used Azure Functions and API Management to build a vendor agnostic interface for providing selected patient data to an IVR vendor.}
                 \resumeItem{Worked with multiple teams and pharmacy product owners and presented the prototype to executive leadership.}
-            \resumeItemListEnd
-      
-        \resumeSubheading
-            {Advanced Repair Agent}{Aug 2024 -- May 2026}
+            \resumeItemListEnd%
+
+        \resumeSubheading%
+            {Advanced Repair Agent}{Aug 2024 --- May 2026}
             {Best Buy}{Westland, MI}
-            \resumeItemListStart
+            \resumeItemListStart%
                 \resumeItem{Diagnosed and resolved hardware, OS, and driver issues across Windows, macOS, and mobile devices, consistently closing 4 repair tickets per shift to meet daily targets.}
                 \resumeItem{Analyzed client reported symptoms using system monitoring and diagnostic utilities to isolate root causes and restore device stability.}
                 \resumeItem{Explained diagnostic findings and recommendations to non technical clients while consistently meeting membership sales targets.}
                 \resumeItem{Provided technical support in person, by phone, and through remote digital channels.}
-            % \resumeItemListEnd
-          
-      \resumeSubHeadingListEnd
-      
+            \resumeItemListEnd%
+
+      \resumeSubHeadingListEnd%
+
     %-----------PROJECTS-----------
     \section{Projects}
-      \resumeSubHeadingListStart  
+      \resumeSubHeadingListStart%
 
-        \resumeProjectHeading
+        \resumeProjectHeading%
             {\textbf{AI Requirements Generator} $|$ \emph{Angular, NestJS, PostgreSQL, OpenRouter, Ollama, Azure API}}{}
-            \resumeItemListStart
+            \resumeItemListStart%
                 \resumeItem{Developed a full stack web app that automatically turns business documents into Azure DevOps requirement tickets for Wayne State's senior capstone.}
                 \resumeItem{Built backend services with NestJS and PostgreSQL for authentication and management of generated documents.}
                 \resumeItem{Integrated Azure API to automatically import generated tickets into Azure organizations.}
-            \resumeItemListEnd
+            \resumeItemListEnd%
 
-        \resumeProjectHeading
+        \resumeProjectHeading%
             {\textbf{Self Hosted Homelab} $|$ \emph{Proxmox, Terraform, Ansible, Tailscale, Linux}}{}
-            \resumeItemListStart
+            \resumeItemListStart%
                 \resumeItem{Deployed a Proxmox server running Linux VMs and LXC containers for remote development, multiplayer game servers, and local LLM inference.}
                 \resumeItem{Automated VM and container deployment using Infrastructure as Code (Terraform and Ansible) with Cloud Init templates for reproducible deployments.}
                 \resumeItem{Configured networking with Tailscale to securely access internal services and host multiplayer sessions without exposing public ports.}
-            \resumeItemListEnd
+            \resumeItemListEnd%
 
-      \resumeSubHeadingListEnd
-        
+      \resumeSubHeadingListEnd%
+
 \end{document}
