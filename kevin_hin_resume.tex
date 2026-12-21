@@ -10,14 +10,12 @@
 
 \urlstyle{same}
 
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
+\raggedbottom\raggedright\setlength{\tabcolsep}{0in}
 
 % Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\titlerule \vspace{-5pt}]
+}{}{0em}{}[\titlerule\vspace{-5pt}]
 
 \pdfgentounicode=1
 
@@ -63,15 +61,15 @@
     \section{Education}
       \resumeSubHeadingListStart
         \resumeSubheading
-          {Wayne State University}{Dec 2026}
-          {B.S. in Computer Science}{Detroit, MI}
+          {Wayne State University - College of Engineering}{Dec 2026}
+          {Bachelors of Science in Computer Science}{Detroit, MI}
       \resumeSubHeadingListEnd
       
     %-----------TECHNICAL SKILLS-----------
     \section{Technical Skills}
      \begin{itemize}[leftmargin=0.15in, label={}]
         \small{\item{
-        {\textbf{Languages}: C\#, Python, TypeScript, JavaScript, Java, SQL, Bash, PowerShell, HTML/CSS}\\
+        {\textbf{Languages}: C\#, Python, TypeScript/JavaScript, Java, C/C++, SQL, Bash, PowerShell, HTML/CSS}\\
         {\textbf{Frameworks \& Libraries}: .NET, Node.js, React, Next.js, NestJS, Angular}\\
         {\textbf{Technologies}: Azure, DBMS (MongoDB, PostgreSQL, Cosmos DB), Git, Linux, Docker}
 
@@ -84,7 +82,7 @@
     
         \resumeSubheading
             {IT Intern}{May 2026 -- Aug 2026}
-            {Meijer -- Pharmacy Systems}{Grand Rapids, MI}
+            {Meijer}{Grand Rapids, MI}
             \resumeItemListStart
                 \resumeItem{Built and deployed a C\#/.NET API prototype that identifies callers by phone number and retrieves pharmacy data from an EHR to help automate routine pharmacy calls.}
                 \resumeItem{Stored phone numbers and external patient IDs in Azure Cosmos DB without exposing internal patient IDs.}
@@ -94,13 +92,13 @@
       
         \resumeSubheading
             {Advanced Repair Agent}{Aug 2024 -- May 2026}
-            {Best Buy -- Geek Squad}{Westland, MI}
+            {Best Buy}{Westland, MI}
             \resumeItemListStart
-                \resumeItem{Diagnosed and resolved hardware, OS, and driver failures across Windows, macOS, and mobile devices, consistently closing 4 repair tickets per shift to meet daily turnaround targets.}
+                \resumeItem{Diagnosed and resolved hardware, OS, and driver issues across Windows, macOS, and mobile devices, consistently closing 4 repair tickets per shift to meet daily targets.}
                 \resumeItem{Analyzed client reported symptoms using system monitoring and diagnostic utilities to isolate root causes and restore device stability.}
-                \resumeItem{Explained diagnostic findings and recommendations to non-technical clients while consistently meeting membership sales targets.}
+                \resumeItem{Explained diagnostic findings and recommendations to non technical clients while consistently meeting membership sales targets.}
                 \resumeItem{Provided technical support in person, by phone, and through remote digital channels.}
-            \resumeItemListEnd
+            % \resumeItemListEnd
           
       \resumeSubHeadingListEnd
       
@@ -109,18 +107,18 @@
       \resumeSubHeadingListStart  
 
         \resumeProjectHeading
-            {\textbf{AI Requirements Generator -- Urban Science} $|$ \emph{Angular, NestJS, PostgreSQL, OpenRouter, Ollama}}{}
+            {\textbf{AI Requirements Generator} $|$ \emph{Angular, NestJS, PostgreSQL, OpenRouter, Ollama, Azure API}}{}
             \resumeItemListStart
-                \resumeItem{Developed a full stack web app that automatically turns business documents into Azure DevOps requirement tickets for Urban Science's Wayne State senior capstone.}
+                \resumeItem{Developed a full stack web app that automatically turns business documents into Azure DevOps requirement tickets for Wayne State's senior capstone.}
                 \resumeItem{Built backend services with NestJS and PostgreSQL for authentication and management of generated documents.}
-                \resumeItem{Configured OpenRouter and Ollama to return structured responses that match Azure DevOps ticket fields.}
+                \resumeItem{Integrated Azure API to automatically import generated tickets into Azure organizations.}
             \resumeItemListEnd
 
         \resumeProjectHeading
             {\textbf{Self Hosted Homelab} $|$ \emph{Proxmox, Terraform, Ansible, Tailscale, Linux}}{}
             \resumeItemListStart
                 \resumeItem{Deployed a Proxmox server running Linux VMs and LXC containers for remote development, multiplayer game servers, and local LLM inference.}
-                \resumeItem{Automated VM and container deployment using Infrastructure as Code (Terraform and Ansible) with Cloud-Init templates for reproducible deployments.}
+                \resumeItem{Automated VM and container deployment using Infrastructure as Code (Terraform and Ansible) with Cloud Init templates for reproducible deployments.}
                 \resumeItem{Configured networking with Tailscale to securely access internal services and host multiplayer sessions without exposing public ports.}
             \resumeItemListEnd
 
